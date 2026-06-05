@@ -1,0 +1,25 @@
+backend:
+  name: github
+  repo: amit140507/decaptest
+  branch: main
+
+media_folder: public/uploads
+public_folder: /uploads
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: pages
+    label: Pages
+    files:
+      - name: home
+        label: Home Page
+        file: content/pages/home.json
+        format: json
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: description, label: Description, widget: text }
+          - { name: primaryButtonText, label: Primary Button Text, widget: string }
+          - { name: primaryButtonUrl, label: Primary Button URL, widget: string }
+          - { name: secondaryButtonText, label: Secondary Button Text, widget: string }
+          - { name: secondaryButtonUrl, label: Secondary Button URL, widget: string }
