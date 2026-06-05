@@ -3,6 +3,6 @@
   "description": "This Next.js page is powered by content stored in Git. Open /admin, sign in with GitHub, and publish changes through your repository.",
   "primaryButtonText": "Open CMS",
   "primaryButtonUrl": "/admin/",
-  "secondaryButtonText": "Cloudflare Pages",
+  "secondaryButtonText": "Cloudflare Page",
   "secondaryButtonUrl": "https://pages.cloudflare.com/"
 }
